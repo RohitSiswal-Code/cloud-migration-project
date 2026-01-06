@@ -1,0 +1,74 @@
+bash: ./script.sh: No such file or directory
+Database Connected.
+New Table Created.
+Error: [Errno 2] No such file or directory: 'employees.csv'
+Database Connected.
+New Table Created.
+Starting Data Load...
+Loaded: Karan
+Loaded: Simran
+Loaded: Vikram
+Loaded: Neha
+All Data Loaded Successfully!
+
+--- FINAL REPORT ---
+(104, 'Karan', 45000)
+(105, 'Simran', 52000)
+(106, 'Vikram', 60000)
+(107, 'Neha', 70000)
+Database Connected.
+New Table Created.
+Starting Data Load...
+Loaded: Karan
+Loaded: Simran
+Loaded: Vikram
+Loaded: Neha
+All Data Loaded Successfully!
+
+--- FINAL REPORT ---
+(104, 'Karan', 45000)
+(105, 'Simran', 52000)
+(106, 'Vikram', 60000)
+(107, 'Neha', 70000)
+Database Connected.
+New Table Created.
+Starting Data Load...
+Loaded: Karan
+Loaded: Simran
+Loaded: Vikram
+Loaded: Neha
+All Data Loaded Successfully!
+
+--- FINAL REPORT ---
+(104, 'Karan', 45000)
+(105, 'Simran', 52000)
+(106, 'Vikram', 60000)
+(107, 'Neha', 70000)
+Database Connected.
+New Table Created.
+Starting Data Load...
+Loaded: Karan
+Loaded: Simran
+Loaded: Vikram
+Loaded: Neha
+All Data Loaded Successfully!
+
+--- FINAL REPORT ---
+(104, 'Karan', 45000)
+(105, 'Simran', 52000)
+(106, 'Vikram', 60000)
+(107, 'Neha', 70000)
+Database Connected.
+New Table Created.
+Starting Data Load...
+Loaded: Karan
+Loaded: Simran
+Loaded: Vikram
+Loaded: Neha
+All Data Loaded Successfully!
+
+--- FINAL REPORT ---
+(104, 'Karan', 45000)
+(105, 'Simran', 52000)
+(106, 'Vikram', 60000)
+(107, 'Neha', 70000)
